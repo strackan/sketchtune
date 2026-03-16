@@ -1,0 +1,12 @@
+{
+  "title": "Phase 1 Test",
+  "bpm": 90,
+  "key": "Am",
+  "time_signature": "4/4",
+  "measures": 8,
+  "tracks": {
+    "drums": "pattern:basic-rock",
+    "bass": "Am G F E",
+    "chords": "Am G F E"
+  }
+}

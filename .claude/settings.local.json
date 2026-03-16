@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(where fluidsynth:*)",
+      "Bash(winget install:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh release:*)",
+      "Bash(mkdir:*)",
+      "Bash(# pyfluidsynth:*)",
+      "Bash(curl:*)",
+      "WebSearch",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
